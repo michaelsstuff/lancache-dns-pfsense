@@ -1,0 +1,29 @@
+# SSH keys - never commit these!
+lancache-ssh-key
+lancache-ssh-key.pub
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
